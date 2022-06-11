@@ -1,4 +1,4 @@
-### Johan DT Project: 
+# Johan DT Project: 
 I will be creating a program to keep track of my boxing progression, with a program I'm calling Pygmachía. The purpose of Pygmachía will be to store inputted data and then display it in a user-friendly manner, the data that will be inputted will be from a device called Hyksu which are sensors in a glove that track your punch power per round, number of punches per round, intensity per round, overall power, overall punches, and overall intensity. The data is taken from a 3 x 3 min round bag work. I want to make this program because the current GUI for the Hyksu is very confusing and doesn't store multiple people's data or multiple workouts to track progression. I want the program to be visually appealing and be able to store data. 
 
 ## Who your stakeholders are? 
