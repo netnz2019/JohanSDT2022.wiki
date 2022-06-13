@@ -5,3 +5,8 @@ This week was a bit hectic for me as I still didn't have a laptop I could use at
 ### Week 3 Term 2
 This week I got my laptop and I started setting things up at this point my GitHub account was looking very bleak because I had set up my own one and when I did work on it I thought that it was like google docs and I lost quite a bit of progress on my GitHub so I was a bit unmotivated to do work on my Github. I tried doing some research to see what it would look like if I animated my program by making the data move to show progression as visibly as possible but this was well out of my skill range. The majority of this week was spent looking for different ways I would be able to display the data that would be inputted. 
 ### Week 4 Term 2
+I worked on my GUI for my program some more. I did all of this on pen and paper because that is the easiest way to show my coach and make immediate feedback. I then lost these papers with my GUI on them. I am going to re-create the GUI I made on draw.io. I choose this because I can then print off the GUI to take to my boxing coach. This way I don't have to redraw the whole GUI every time I make a mistake or if I want to try and make it look a little different.  
+### Week 5 Term 2
+Didn't get much done this week, just looked more at how I'm gonna store the data and how I want the program to work.  
+### Week 6 Term 2
+I finished making the GUI again on draw.io this is what it looks like: 
