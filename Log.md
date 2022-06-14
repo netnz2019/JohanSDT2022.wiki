@@ -9,4 +9,4 @@ I worked on my GUI for my program some more. I did all of this on pen and paper 
 ### Week 5 Term 2
 Didn't get much done this week, just looked more at how I'm gonna store the data and how I want the program to work.  
 ### Week 6 Term 2
-I finished making the GUI again on draw.io this is what it looks like: 
+I finished making the GUI again on draw.io this is what it looks like: [DRAW.IO](https://drive.google.com/file/d/1CS9sUwdQBVrkmzauo1qrYhRxiXbRpM9r/view?usp=sharing)
