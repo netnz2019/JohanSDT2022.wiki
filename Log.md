@@ -7,6 +7,6 @@ This week I got my laptop and I started setting things up at this point my GitHu
 ### Week 4 Term 2
 I worked on my GUI for my program some more. I did all of this on pen and paper because that is the easiest way to show my coach and make immediate feedback. I then lost these papers with my GUI on them. I am going to re-create the GUI I made on draw.io. I choose this because I can then print off the GUI to take to my boxing coach. This way I don't have to redraw the whole GUI every time I make a mistake or if I want to try and make it look a little different.  
 ### Week 5 Term 2
-Didn't get much done this week, just looked more at how I'm gonna store the data and how I want the program to work.  
+Didn't get much done this week, just looked more at how I'm gonna store the data and how I want the program to work. One key change about the data storage that I'm going to make is that the user doesn't have to enter the averages and the totals, this will just be done with equations in my program. This is to minimize human error when entering data as the end-user will have fewer numbers to enter.   
 ### Week 6 Term 2
 I finished making the GUI again on draw.io this is what it looks like: [DRAW.IO](https://drive.google.com/file/d/1CS9sUwdQBVrkmzauo1qrYhRxiXbRpM9r/view?usp=sharing)
