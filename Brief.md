@@ -8,8 +8,7 @@ My boxing coach, and the manager at the boxing academy
 I want the program to be able to store data that is gotten from the hykso program in a visually appealing manner, I also want the program to be able to calculate averages for all the various things, this will just be simple mathematical equations.
 
 ## What are the data inputs?
-punch power per round, number of punches per round, intensity per round, overall power, overall punches, and overall intensity
-
+punch power per round, number of punches per round, intensity per round
 ## What the data output will look like?
 I want to make the program display the input data in various ways such as a bar graph to start off with but I want to try and get the program to be able to show the data in a line graph as well, with will help show progression is a logical eye-friendly manner. 
 
