@@ -10,3 +10,5 @@ I worked on my GUI for my program some more. I did all of this on pen and paper 
 Didn't get much done this week, just looked more at how I'm gonna store the data and how I want the program to work. One key change about the data storage that I'm going to make is that the user doesn't have to enter the averages and the totals, this will just be done with equations in my program. This is to minimize human error when entering data as the end-user will have fewer numbers to enter.   
 ### Week 6 Term 2
 I finished making the GUI again on draw.io this is what it looks like: [DRAW.IO](https://drive.google.com/file/d/1CS9sUwdQBVrkmzauo1qrYhRxiXbRpM9r/view?usp=sharing)
+### Week 7 Term 2 
+I  met with my stakeholder and got feedback about my GUI, I then made another draft for the GUI with the feedback that I got. I also continued to Try and make bar charts with java, it's started to make a bit more sense to me, and am starting to gt to grips with how the basic principles work however I do not fully understand it. 
