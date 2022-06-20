@@ -19,4 +19,7 @@ I had a meeting with my stakeholder to go over the current GUI and this is the f
 ## GUI Draft 2 
 [GUI Draft 2](https://drive.google.com/file/d/18vmKYNYXhaA_xUem5eBsz5O4JoWztIh5/view?usp=sharing)
 ## GUI Feedback and Changes Made
-I met with my stakeholder once more and they had one change they wanted me to make to the second draft, they wanted me to make the "View specific date page table format" to not have so many blnk spaces and have all the boxes be connected. 
+I met with my stakeholder once more and they had one change they wanted me to make to the second draft, they wanted me to make the "View specific date page table format" to not have so many blank spaces and have all the boxes be connected. 
+
+## GUI Draft 3
+[GUI Draft 3](https://drive.google.com/file/d/1abx1ecF4SFYdkB6-zdxgniYTK2fGgrUh/view?usp=sharing)
