@@ -1,4 +1,16 @@
 ## GUI Draft 1 
 [Draft 1](https://drive.google.com/file/d/1CS9sUwdQBVrkmzauo1qrYhRxiXbRpM9r/view?usp=sharing)
 ## GUI Feedback and Changes Made
-[Edited Draft 1](https://app.diagrams.net/#G1rvKVe_rmYrT4y9AHr31y7MYF3UQSQ1L_)
+I had a meeting with my stakeholder to go over the current GUI and this is the feedback I received:
+### Things done well:
+1. The layout is logical and is easy to follow and understand
+2. Simple and effective design
+3. Good that you can change the data once it's been entered
+4. Likes the format and the consistency throughout the program
+
+### Things to add or change:
+1. Need to be able to add new members
+2. Have a profile for each member including their data 
+3. Be able to see the data in a basic table format 
+
+[Edited Draft 1](https://app.diagrams.net/#G1rvKVe_rmYrT4y9AHr31y7MYF3UQSQ1L_)*Changes made in red* 
