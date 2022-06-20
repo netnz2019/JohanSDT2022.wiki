@@ -14,3 +14,6 @@ I had a meeting with my stakeholder to go over the current GUI and this is the f
 3. Be able to see the data in a basic table format 
 
 [Edited Draft 1](https://app.diagrams.net/#G1rvKVe_rmYrT4y9AHr31y7MYF3UQSQ1L_)  *Changes made in red* 
+
+
+## GUI Draft 2 
