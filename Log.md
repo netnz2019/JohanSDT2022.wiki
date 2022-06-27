@@ -12,3 +12,5 @@ I didn't get much done this week, just looked more at how I'm going to store the
 I finished making the GUI again on draw.io this is what it looks like [DRAW.IO](https://drive.google.com/file/d/1CS9sUwdQBVrkmzauo1qrYhRxiXbRpM9r/view?usp=sharing)
 ### Week 7 Term 2 
 I  met with my stakeholder and got feedback about my GUI, I then made another draft for the GUI with the feedback that I got. I also continued to Try and make bar charts with java, it's started to make a bit more sense to me, and am starting to get to grips with how the basic principles work however I do not fully understand it. I have encountered a big problem with my method of showing data using the graph. Because all the numerical values of the numbers are so different some numbers would look unproportional to each other. 
+### Week 8 Term 2
+I am going to start making my program using Netbeans. My first step will be to actually make the GUI in the program and then creating the different classes that I will be needing. At the moment I need to have a member class, and data storing class that will store the data that is entered. 
