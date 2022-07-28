@@ -18,3 +18,4 @@ I am going to start making my program using NetBeans. My first step will be to a
 I have gotten the card layout to fully work how I want it to work. I have decided that I am not going to do a graph but just do a table. I am now planning on making the numbers on the table have colors instead, so if there's a decrease in the number then the number is going to be red, and if there is a increase in the number then the number will be green. This will allow me to track the progress easily in a visual manner.  
 ### Week 1 Term 3 
 There have been noumorus problems with the GUI, because netbeans autogenerates the GUI code I cant change the window size easily. This was quite a big problem for me as I had to constantly redo pages. I found out the reason why the window size was changing was because the gaps in netbeans were set to 
+I was also harrsed sexually and physically by lockie and jayden!!!! Help!!!! 
