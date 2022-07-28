@@ -16,3 +16,5 @@ I  met with my stakeholder and got feedback about my GUI, I then made another dr
 I am going to start making my program using NetBeans. My first step will be to actually make the GUI in the program and then creating the different classes that I will be needing. At the moment I need to have a member class, and data storing class that will store the data that is entered. 
 ### Week 10 Term 2
 I have gotten the card layout to fully work how I want it to work. I have decided that I am not going to do a graph but just do a table. I am now planning on making the numbers on the table have colors instead, so if there's a decrease in the number then the number is going to be red, and if there is a increase in the number then the number will be green. This will allow me to track the progress easily in a visual manner.  
+### Week 1 Term 3 
+There have been noumorus problems with the GUI, because netbeans autogenerates the GUI code I cant change the window size easily. This was quite a big problem for me as I had to constantly redo pages. I found out the reason why the window size was changing was because the gaps in netbeans were s
