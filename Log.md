@@ -17,9 +17,13 @@ I  met with my stakeholder and got feedback about my GUI, I then made another dr
 I am going to start making my program using NetBeans. My first step will be to actually make the GUI in the program and then creating the different classes that I will be needing. At the moment I need to have a member class, and data storing class that will store the data that is entered. 
 ### Week 10 Term 2
 I have gotten the card layout to fully work how I want it to work. I have decided that I am not going to do a graph but just do a table. I am now planning on making the numbers on the table have colors instead, so if there's a decrease in the number then the number is going to be red, and if there is a increase in the number then the number will be green. This will allow me to track the progress easily in a visual manner.  
+![image](https://user-images.githubusercontent.com/105576788/184247707-1855a2e9-b9bc-4691-b334-daa6fa8433c7.png)
+
 ### Week 1 Term 3 
 There have been numerous problems with the GUI, because Netbeans autogenerates the GUI code I can't change the window size easily. This was quite a big problem for me as I had to constantly redo pages. I found out the reason why the window size was changing was that the gaps in Netbeans were set to 
 fixed instead of resizable. 
+![image](https://user-images.githubusercontent.com/105576788/184247367-03c19fac-5f41-4dc5-aef1-b3201fbd5177.png)
+
 ### Week 2 Term 3 
 I worked on making the program add a new member to the combo box every time a member is added. I didn't get a lot of progress done with this as it's very confusing to me. 
 ![image](https://user-images.githubusercontent.com/105576788/184247187-39fdea5c-55ce-4d34-9281-4e933f2744a6.png)
