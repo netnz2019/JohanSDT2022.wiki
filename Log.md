@@ -4,6 +4,7 @@ I spent the whole week thinking of ideas for my project, I had many different id
 This week was a bit hectic for me as I still didn't have a laptop I could use at home, so I decided to start drawing my GUI for the program, I was able to come up with several designs that I liked and was ready to go show my shareholder. I then showed my coach the different GUI designs and we decided to go with the most functional and easiest one to input data, this is because my coach will have to enter over 40 boxers' data and he wants to do this in the fastest manner otherwise it would be too time-consuming. 
 ### Week 3 Term 2
 This week I got my laptop and I started setting things up at this point my GitHub account was looking very bleak because I had set up my own one and when I did work on it I thought that it was like google docs and I lost quite a bit of progress on my GitHub so I was a bit unmotivated to do work on my Github. I tried doing some research to see what it would look like if I animated my program by making the data move to show progression as visibly as possible but this was well out of my skill range. The majority of this week was spent looking for different ways I would be able to display the data that would be inputted. 
+
 ### Week 4 Term 2
 I worked on my GUI for my program some more. I did all of this on pen and paper because that is the easiest way to show my coach and make immediate feedback. I then lost these papers with my GUI on them. I am going to re-create the GUI I made on draw.io. I choose this because I can then print off the GUI to take to my boxing coach. This way I don't have to redraw the whole GUI every time I make a mistake or if I want to try and make it look a little different.  
 ### Week 5 Term 2
@@ -21,3 +22,5 @@ There have been numerous problems with the GUI, because Netbeans autogenerates t
 fixed instead of resizable. 
 ### Week 2 Term 3 
 I worked on making the program add a new member to the combo box every time a member is added. I didn't get a lot of progress done with this as it's very confusing to me. 
+![image](https://user-images.githubusercontent.com/105576788/184247187-39fdea5c-55ce-4d34-9281-4e933f2744a6.png)
+
