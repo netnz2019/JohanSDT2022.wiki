@@ -20,3 +20,4 @@ I have gotten the card layout to fully work how I want it to work. I have decide
 There have been numerous problems with the GUI, because Netbeans autogenerates the GUI code I can't change the window size easily. This was quite a big problem for me as I had to constantly redo pages. I found out the reason why the window size was changing was that the gaps in Netbeans were set to 
 fixed instead of resizable. 
 ### Week 2 Term 3 
+I worked on making the program add a new member to the combo box every time a member is added. I didn't get a lot of progress done with this as it's very confusing to me. 
