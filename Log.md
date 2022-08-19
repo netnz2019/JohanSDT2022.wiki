@@ -28,3 +28,8 @@ fixed instead of resizable.
 I worked on making the program add a new member to the combo box every time a member is added. I didn't get a lot of progress done with this as it's very confusing to me. 
 ![image](https://user-images.githubusercontent.com/105576788/184247187-39fdea5c-55ce-4d34-9281-4e933f2744a6.png)
 
+### Week 3 Term 3 
+This week I worked on storing the data that is entered in the program but I'm still unsure on how to make a new csv file to store the data in when you create a new member. I wont be able to store any of the entered data before I figure this out because at the moment I cant store data but the data goes away once the program is closed which makes the program useless as you'd have to re enter the data every time after starting the program. This would be very time consuming and is not ideal. 
+
+### Week 4 Term 3 
+I'm still stuck on how I'm going to store the data in the program, I've tried using an array list and a builder to store the data. If I was doing this program in python I would be able to make the program create a new variable each time a member is added, I would then be able to store data inside of the variable that I just created. It would also be a lot easier to make the stored data show up in the program. 
