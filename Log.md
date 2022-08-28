@@ -33,3 +33,8 @@ This week I worked on storing the data that is entered in the program but I'm st
 
 ### Week 4 Term 3 
 I'm still stuck on how I'm going to store the data in the program, I've tried using an array list and a builder to store the data. If I was doing this program in python I would be able to make the program create a new variable each time a member is added, I would then be able to store data inside of the variable that I just created. It would also be a lot easier to make the stored data show up in the program. 
+
+### Week 5 Term 3 
+I worked on the Combobox again, I tried switching the variable around but I don't know how to convert the ArrayList into a string format to make it printable in the Combobox. This is what my attempt looked like:
+![image](https://user-images.githubusercontent.com/105576788/186770081-9de2831e-d5b3-48ef-ac48-257de987c4b3.png)
+
