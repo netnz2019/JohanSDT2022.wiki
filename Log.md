@@ -39,5 +39,5 @@ I worked on the Combobox again, I tried switching the variable around but I don'
 ![image](https://user-images.githubusercontent.com/105576788/186770081-9de2831e-d5b3-48ef-ac48-257de987c4b3.png)
 ### Week 6 Term 3 
 I had a in depth meeting with my mentor Trevor about how the data is going to be stored. I hen decided that I'm going to store the data in a ArrayList of Arrays format. This allows me to have Arrays inside of my array list. This makes it so that my data is more secure to store and it also allows me to allocate my data easier. This is what the array list will be storing:
-
 ![image](https://user-images.githubusercontent.com/105576788/187300430-d3167cd9-d0f7-43bc-9b12-402236cb0fb9.png)
+There might be some slight altercations to the variables that are being stored and he positioning of the data but the concept stays the same. Each member will get there own line in the text file. The first few variables that are going to be stored will be the members unique data such as their name, weigh, and number of bouts. 
