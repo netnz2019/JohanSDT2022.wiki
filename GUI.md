@@ -24,6 +24,7 @@ I met with my stakeholder once more and they had one change they wanted me to ma
 ## GUI Draft 3
 [GUI Draft 3](https://drive.google.com/file/d/1abx1ecF4SFYdkB6-zdxgniYTK2fGgrUh/view?usp=sharing)
 ## Final GUI in Program
+Due to me having to have removed some features the program does not look like a replica of the GUI drafts that I made. However I met with my stakeholder concerning the GUI of the program and he said that he still likes it and the key features that he wanted to have is still there. 
 ![image](https://user-images.githubusercontent.com/105576788/190935955-3424be82-5513-411b-803d-835b39fb835e.png)
 ![image](https://user-images.githubusercontent.com/105576788/190935983-6b704c59-d06d-4d7f-89dd-01da46dfd1ed.png)
 ![image](https://user-images.githubusercontent.com/105576788/190935993-c0fd013f-3cc9-4ada-b0f6-7173227f207d.png)
