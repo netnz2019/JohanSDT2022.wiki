@@ -40,9 +40,12 @@ I worked on the Combobox again, I tried switching the variable around but I don'
 ### Week 6 Term 3 
 I had a in depth meeting with my mentor Trevor about how the data is going to be stored. I hen decided that I'm going to store the data in a ArrayList of Arrays format. This allows me to have Arrays inside of my array list. This makes it so that my data is more secure to store and it also allows me to allocate my data easier. This is what the array list will be storing:
 ![image](https://user-images.githubusercontent.com/105576788/187300430-d3167cd9-d0f7-43bc-9b12-402236cb0fb9.png)
-There might be some slight altercations to the variables that are being stored and he positioning of the data but the concept stays the same. Each member will get there own line in the text file. The first few variables that are going to be stored will be the member's unique data such as their name, weight, and number of bouts. 
+There might be some slight alterations to the variables that are being stored and the positioning of the data but the concept stays the same. Each member will get their own line in the text file. The first few variables that are going to be stored will be the member's unique data such as their name, weight, and a number of bouts. 
 ### Week 7 Term 3 
 I have been struggling with coding the code to be able to read the data from the text file, my try-and-catch codes aren't properly working. This is what my code looks like:
 ![image](https://user-images.githubusercontent.com/105576788/189554453-24032ed2-b7a5-4ecb-a7d6-36f7f424fd59.png)
-
+### Week 8 Term 3 
+I had lots of meetings with Trevor about how the data would be processed and this helped improved my understanding of how to code the program. 
+### Week 9 Term 3 
+I managed to get the program to read the file and into the program. I also made it so that the program can process the information in the text file. I also got the program to be able to add names to the Combobox where you select the member.  
  
