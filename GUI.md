@@ -23,3 +23,12 @@ I met with my stakeholder once more and they had one change they wanted me to ma
 
 ## GUI Draft 3
 [GUI Draft 3](https://drive.google.com/file/d/1abx1ecF4SFYdkB6-zdxgniYTK2fGgrUh/view?usp=sharing)
+#Final GUI in Program
+![image](https://user-images.githubusercontent.com/105576788/190935955-3424be82-5513-411b-803d-835b39fb835e.png)
+![image](https://user-images.githubusercontent.com/105576788/190935983-6b704c59-d06d-4d7f-89dd-01da46dfd1ed.png)
+![image](https://user-images.githubusercontent.com/105576788/190935993-c0fd013f-3cc9-4ada-b0f6-7173227f207d.png)
+![image](https://user-images.githubusercontent.com/105576788/190936008-ce77a2cb-5c7d-43e7-9047-a23c833e86b0.png)
+
+
+
+
